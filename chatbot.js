@@ -1,4 +1,4 @@
-// Чат-бот Aroma Shop: отвечает на частые вопросы и ищет товары.
+// Чат-бот ESSENS Максаткан: отвечает на частые вопросы и ищет товары.
 // Работает прямо в браузере, без сервера. Использует products, t, fmt, pname,
 // memberPrice, cart, saveCart, toast, lang и WHATSAPP из app.js.
 
@@ -7,11 +7,11 @@ const INSTAGRAM = "essens_bussines";
 
 const BOT = {
   ru: {
-    title: "Помощник Aroma Shop",
+    title: "Помощник ESSENS Максаткан",
     status: "Отвечает сразу",
     ph: "Напишите вопрос или код аромата",
     quick: { discount: "Скидка 40%", register: "Регистрация", order: "Как заказать", delivery: "Доставка", find: "Найти товар", contact: "Связаться" },
-    greet: "Здравствуйте! Я помощник Aroma Shop. Подскажу цены, расскажу про скидку 40% и как оформить заказ. Выберите вопрос ниже или напишите код аромата, например w187.",
+    greet: "Здравствуйте! Я помощник ESSENS Максаткан. Подскажу цены, расскажу про скидку 40% и как оформить заказ. Выберите вопрос ниже или напишите код аромата, например w187.",
     hello: "Здравствуйте! Чем могу помочь?",
     discount: "После регистрации в ESSENS все товары дешевле на 40%. Например, парфюм за {p} будет стоить {m}. Цена со скидкой указана в каждой карточке товара.",
     register: "Для регистрации укажите номер дистрибьютора <b>{d}</b>. Если нужна помощь с регистрацией, напишите в Instagram @{i}.",
@@ -25,11 +25,11 @@ const BOT = {
     contact: "Связаться с консультантом:",
   },
   en: {
-    title: "Aroma Shop assistant",
+    title: "ESSENS Maksatkan assistant",
     status: "Replies instantly",
     ph: "Type a question or perfume code",
     quick: { discount: "40% discount", register: "Registration", order: "How to order", delivery: "Delivery", find: "Find a product", contact: "Contact" },
-    greet: "Hi! I'm the Aroma Shop assistant. I can tell you prices, explain the 40% discount and how to order. Pick a question below or type a perfume code, e.g. w187.",
+    greet: "Hi! I'm the ESSENS Maksatkan assistant. I can tell you prices, explain the 40% discount and how to order. Pick a question below or type a perfume code, e.g. w187.",
     hello: "Hello! How can I help?",
     discount: "After registering with ESSENS, every product is 40% cheaper. For example, a perfume priced {p} will cost {m}. The member price is shown on every product card.",
     register: "To register, enter distributor number <b>{d}</b>. If you need help signing up, message @{i} on Instagram.",
@@ -43,11 +43,11 @@ const BOT = {
     contact: "Contact the consultant:",
   },
   ky: {
-    title: "Aroma Shop жардамчысы",
+    title: "ESSENS Максаткан жардамчысы",
     status: "Дароо жооп берет",
     ph: "Суроо же жыттын кодун жазыңыз",
     quick: { discount: "40% арзандатуу", register: "Катталуу", order: "Кантип заказ берем", delivery: "Жеткирүү", find: "Товар табуу", contact: "Байланышуу" },
-    greet: "Саламатсызбы! Мен Aroma Shop жардамчысымын. Бааларды айтып, 40% арзандатуу жана заказ берүү тууралуу түшүндүрөм. Төмөндөн суроо тандаңыз же жыттын кодун жазыңыз, мисалы w187.",
+    greet: "Саламатсызбы! Мен ESSENS Максаткан жардамчысымын. Бааларды айтып, 40% арзандатуу жана заказ берүү тууралуу түшүндүрөм. Төмөндөн суроо тандаңыз же жыттын кодун жазыңыз, мисалы w187.",
     hello: "Саламатсызбы! Эмне жардам керек?",
     discount: "ESSENS'ке катталгандан кийин бардык товарлар 40% арзан болот. Мисалы, {p} турган парфюм {m} болот. Арзандатылган баа ар бир товардын карточкасында көрсөтүлгөн.",
     register: "Катталуу үчүн дистрибьютордун номерин көрсөтүңүз: <b>{d}</b>. Катталууда жардам керек болсо, Instagram'дагы @{i} барагына жазыңыз.",
@@ -61,11 +61,11 @@ const BOT = {
     contact: "Консультант менен байланышуу:",
   },
   uz: {
-    title: "Aroma Shop yordamchisi",
+    title: "ESSENS Maksatkan yordamchisi",
     status: "Darhol javob beradi",
     ph: "Savol yoki atir kodini yozing",
     quick: { discount: "40% chegirma", register: "Ro‘yxatdan o‘tish", order: "Qanday buyurtma beraman", delivery: "Yetkazib berish", find: "Mahsulot topish", contact: "Bog‘lanish" },
-    greet: "Assalomu alaykum! Men Aroma Shop yordamchisiman. Narxlarni aytaman, 40% chegirma va buyurtma berish haqida tushuntiraman. Quyidan savol tanlang yoki atir kodini yozing, masalan w187.",
+    greet: "Assalomu alaykum! Men ESSENS Maksatkan yordamchisiman. Narxlarni aytaman, 40% chegirma va buyurtma berish haqida tushuntiraman. Quyidan savol tanlang yoki atir kodini yozing, masalan w187.",
     hello: "Assalomu alaykum! Qanday yordam bera olaman?",
     discount: "ESSENS’da ro‘yxatdan o‘tgach, barcha mahsulotlar 40% arzon bo‘ladi. Masalan, {p} turadigan atir {m} bo‘ladi. Chegirmali narx har bir mahsulot kartochkasida ko‘rsatilgan.",
     register: "Ro‘yxatdan o‘tish uchun distribyutor raqamini kiriting: <b>{d}</b>. Yordam kerak bo‘lsa, Instagram’dagi @{i} sahifasiga yozing.",
@@ -79,11 +79,11 @@ const BOT = {
     contact: "Maslahatchi bilan bog‘lanish:",
   },
   kk: {
-    title: "Aroma Shop көмекшісі",
+    title: "ESSENS Максаткан көмекшісі",
     status: "Бірден жауап береді",
     ph: "Сұрақ немесе иіс кодын жазыңыз",
     quick: { discount: "40% жеңілдік", register: "Тіркелу", order: "Қалай тапсырыс беремін", delivery: "Жеткізу", find: "Тауар табу", contact: "Байланысу" },
-    greet: "Сәлеметсіз бе! Мен Aroma Shop көмекшісімін. Бағаларды айтып, 40% жеңілдік пен тапсырыс беру туралы түсіндіремін. Төменнен сұрақ таңдаңыз немесе иіс кодын жазыңыз, мысалы w187.",
+    greet: "Сәлеметсіз бе! Мен ESSENS Максаткан көмекшісімін. Бағаларды айтып, 40% жеңілдік пен тапсырыс беру туралы түсіндіремін. Төменнен сұрақ таңдаңыз немесе иіс кодын жазыңыз, мысалы w187.",
     hello: "Сәлеметсіз бе! Немен көмектесе аламын?",
     discount: "ESSENS-ке тіркелгеннен кейін барлық тауарлар 40% арзандайды. Мысалы, {p} тұратын парфюм {m} болады. Жеңілдік бағасы әр тауардың карточкасында көрсетілген.",
     register: "Тіркелу үшін дистрибьютор нөмірін көрсетіңіз: <b>{d}</b>. Тіркелуге көмек керек болса, Instagram-дағы @{i} парақшасына жазыңыз.",

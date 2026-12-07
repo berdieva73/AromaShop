@@ -9,7 +9,7 @@ window.LANGS = [
 
 window.I18N = {
   ru: {
-    title: "Aroma Shop — парфюмерия и косметика ESSENS в Кыргызстане",
+    title: "ESSENS Максаткан — парфюмерия и косметика ESSENS в Кыргызстане",
     currency: "с",
     topbar: "Бесплатная доставка по Бишкеку от 5 000 с · Заказ через WhatsApp",
     search: "Поиск товара, например w187 или крем",
@@ -32,8 +32,8 @@ window.I18N = {
     checkout: "Оформить заказ в WhatsApp",
     cart_empty: "Корзина пуста",
     toast: "Добавлено в корзину",
-    footer1: "<b>Aroma Shop</b> — независимый консультант. Цены и фото товаров взяты с essens.kg и могут меняться.",
-    footer2: "Это не официальный сайт ESSENS.",
+    footer1: "<b>ESSENS Максаткан</b> — независимый партнёр ESSENS. Цены и фото товаров взяты с essens.kg и могут меняться.",
+    footer2: "Личный сайт партнёра. Официальный сайт компании — essens.kg.",
     wa_hello: "Здравствуйте! Хочу заказать:",
     join_title: "Скидка 40% после регистрации",
     join_text: "Зарегистрируйтесь в ESSENS и покупайте все товары со скидкой 40%. При регистрации укажите номер дистрибьютора, а с вопросами пишите в Instagram.",
@@ -46,7 +46,7 @@ window.I18N = {
   },
 
   en: {
-    title: "Aroma Shop — ESSENS perfumes and cosmetics in Kyrgyzstan",
+    title: "ESSENS Maksatkan — ESSENS perfumes and cosmetics in Kyrgyzstan",
     currency: "KGS",
     topbar: "Free delivery in Bishkek on orders over 5,000 KGS · Order via WhatsApp",
     search: "Search products, e.g. w187 or cream",
@@ -69,8 +69,8 @@ window.I18N = {
     checkout: "Order via WhatsApp",
     cart_empty: "Your cart is empty",
     toast: "Added to cart",
-    footer1: "<b>Aroma Shop</b> is an independent consultant. Prices and product photos are taken from essens.kg and may change.",
-    footer2: "This is not the official ESSENS website.",
+    footer1: "<b>ESSENS Maksatkan</b> is an independent ESSENS partner. Prices and product photos are taken from essens.kg and may change.",
+    footer2: "Personal partner website. The company's official website is essens.kg.",
     wa_hello: "Hello! I would like to order:",
     join_title: "40% off after registration",
     join_text: "Register with ESSENS and buy every product at 40% off. Enter the distributor number when you sign up, and message us on Instagram if you have questions.",
@@ -83,7 +83,7 @@ window.I18N = {
   },
 
   ky: {
-    title: "Aroma Shop — Кыргызстандагы ESSENS парфюмериясы жана косметикасы",
+    title: "ESSENS Максаткан — Кыргызстандагы ESSENS парфюмериясы жана косметикасы",
     currency: "сом",
     topbar: "Бишкек боюнча 5 000 сомдон ашкан заказга акысыз жеткирүү · WhatsApp аркылуу заказ",
     search: "Товар издөө, мисалы w187 же крем",
@@ -106,8 +106,8 @@ window.I18N = {
     checkout: "WhatsApp аркылуу заказ берүү",
     cart_empty: "Себет бош",
     toast: "Себетке кошулду",
-    footer1: "<b>Aroma Shop</b> — көз карандысыз консультант. Товарлардын баалары жана сүрөттөрү essens.kg сайтынан алынган жана өзгөрүшү мүмкүн.",
-    footer2: "Бул ESSENS'тин расмий сайты эмес.",
+    footer1: "<b>ESSENS Максаткан</b> — ESSENS'тин көз карандысыз өнөктөшү. Товарлардын баалары жана сүрөттөрү essens.kg сайтынан алынган жана өзгөрүшү мүмкүн.",
+    footer2: "Өнөктөштүн жеке сайты. Компаниянын расмий сайты — essens.kg.",
     wa_hello: "Саламатсызбы! Заказ бергим келет:",
     join_title: "Катталгандан кийин 40% арзандатуу",
     join_text: "ESSENS'ке катталып, бардык товарларды 40% арзандатуу менен алыңыз. Катталып жатканда дистрибьютордун номерин көрсөтүңүз, суроолор болсо Instagram'га жазыңыз.",
@@ -120,7 +120,7 @@ window.I18N = {
   },
 
   uz: {
-    title: "Aroma Shop — Qirg‘izistonda ESSENS parfyumeriyasi va kosmetikasi",
+    title: "ESSENS Maksatkan — Qirg‘izistonda ESSENS parfyumeriyasi va kosmetikasi",
     currency: "KGS",
     topbar: "Bishkek bo‘ylab 5 000 KGS dan ortiq buyurtmalarga bepul yetkazib berish · WhatsApp orqali buyurtma",
     search: "Mahsulot qidirish, masalan w187 yoki krem",
@@ -143,8 +143,8 @@ window.I18N = {
     checkout: "WhatsApp orqali buyurtma berish",
     cart_empty: "Savat bo‘sh",
     toast: "Savatga qo‘shildi",
-    footer1: "<b>Aroma Shop</b> — mustaqil maslahatchi. Mahsulot narxlari va rasmlari essens.kg saytidan olingan va o‘zgarishi mumkin.",
-    footer2: "Bu ESSENS’ning rasmiy sayti emas.",
+    footer1: "<b>ESSENS Maksatkan</b> — ESSENS’ning mustaqil hamkori. Mahsulot narxlari va rasmlari essens.kg saytidan olingan va o‘zgarishi mumkin.",
+    footer2: "Hamkorning shaxsiy sayti. Kompaniyaning rasmiy sayti — essens.kg.",
     wa_hello: "Assalomu alaykum! Buyurtma bermoqchiman:",
     join_title: "Ro‘yxatdan o‘tgach 40% chegirma",
     join_text: "ESSENS’da ro‘yxatdan o‘ting va barcha mahsulotlarni 40% chegirma bilan xarid qiling. Ro‘yxatdan o‘tishda distribyutor raqamini kiriting, savollar bo‘lsa Instagram’da yozing.",
@@ -157,7 +157,7 @@ window.I18N = {
   },
 
   kk: {
-    title: "Aroma Shop — Қырғызстандағы ESSENS парфюмериясы мен косметикасы",
+    title: "ESSENS Максаткан — Қырғызстандағы ESSENS парфюмериясы мен косметикасы",
     currency: "KGS",
     topbar: "Бішкек бойынша 5 000 KGS-тен асатын тапсырысқа тегін жеткізу · WhatsApp арқылы тапсырыс",
     search: "Тауар іздеу, мысалы w187 немесе крем",
@@ -180,8 +180,8 @@ window.I18N = {
     checkout: "WhatsApp арқылы тапсырыс беру",
     cart_empty: "Себет бос",
     toast: "Себетке қосылды",
-    footer1: "<b>Aroma Shop</b> — тәуелсіз кеңесші. Тауарлардың бағалары мен суреттері essens.kg сайтынан алынған және өзгеруі мүмкін.",
-    footer2: "Бұл ESSENS-тің ресми сайты емес.",
+    footer1: "<b>ESSENS Максаткан</b> — ESSENS-тің тәуелсіз серіктесі. Тауарлардың бағалары мен суреттері essens.kg сайтынан алынған және өзгеруі мүмкін.",
+    footer2: "Серіктестің жеке сайты. Компанияның ресми сайты — essens.kg.",
     wa_hello: "Сәлеметсіз бе! Тапсырыс бергім келеді:",
     join_title: "Тіркелгеннен кейін 40% жеңілдік",
     join_text: "ESSENS-ке тіркеліп, барлық тауарларды 40% жеңілдікпен сатып алыңыз. Тіркелу кезінде дистрибьютор нөмірін көрсетіңіз, сұрақтарыңыз болса Instagram-ға жазыңыз.",
