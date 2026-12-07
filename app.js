@@ -1,5 +1,5 @@
 // Номер WhatsApp для заказов (в международном формате, без +)
-const WHATSAPP = "996700000000";
+const WHATSAPP = "996705405494"; // 0705 405 494
 // Скидка для зарегистрированных покупателей
 const MEMBER_DISCOUNT = 0.4;
 const memberPrice = (price) => Math.round(price * (1 - MEMBER_DISCOUNT));
