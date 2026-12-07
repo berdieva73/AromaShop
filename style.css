@@ -16,6 +16,7 @@ button,select,input{font:inherit}
 .search{flex:1}
 .search input{width:100%;padding:11px 16px;border:1px solid var(--line);border-radius:999px;background:var(--light);outline:none}
 .search input:focus{border-color:var(--blue);background:#fff}
+.lang{padding:10px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);font-weight:600;cursor:pointer}
 .cart-btn{position:relative;border:0;background:var(--navy);color:#fff;width:46px;height:46px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
 .cart-btn span{position:absolute;top:-4px;right:-4px;background:var(--gold);color:#fff;font-size:.72rem;font-weight:700;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}
 
@@ -81,6 +82,9 @@ button,select,input{font:inherit}
   .hero-in{grid-template-columns:1fr;padding:36px 20px}
   .header-in{gap:12px}
   .logo{font-size:1.25rem}
+  .header-in{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px}
+  .search{order:3;flex-basis:100%}
+  .lang{margin-left:auto;padding:8px 10px}
   .grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .card{padding:10px}
 }

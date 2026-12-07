@@ -8,15 +8,16 @@
 </head>
 <body>
 
-<div class="topbar">Бесплатная доставка по Бишкеку от 5 000 с · Заказ через WhatsApp</div>
+<div class="topbar" data-i18n="topbar">Бесплатная доставка по Бишкеку от 5 000 с · Заказ через WhatsApp</div>
 
 <header class="header">
   <div class="wrap header-in">
     <a href="#" class="logo">Aroma<span>Shop</span></a>
     <div class="search">
-      <input id="search" type="search" placeholder="Поиск товара, например w187 или крем">
+      <input id="search" type="search" data-i18n-ph="search" placeholder="Поиск товара, например w187 или крем">
     </div>
-    <button class="cart-btn" id="openCart" aria-label="Корзина">
+    <select id="lang" class="lang" aria-label="Язык / Language"></select>
+    <button class="cart-btn" id="openCart" data-i18n-aria="cart_aria" aria-label="Корзина">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
       <span id="cartCount">0</span>
     </button>
@@ -26,24 +27,24 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <p class="eyebrow">Парфюмерия · Уход · Здоровье</p>
-      <h1>Ароматы, которые<br>остаются с вами</h1>
-      <p class="lead">Парфюмы, косметика и средства ухода ESSENS по ценам официального каталога. Выберите товары, соберите корзину и отправьте заказ в один клик.</p>
-      <a href="#catalog" class="btn">Перейти в каталог</a>
+      <p class="eyebrow" data-i18n="eyebrow">Парфюмерия · Уход · Здоровье</p>
+      <h1 data-i18n-html="h1">Ароматы, которые<br>остаются с вами</h1>
+      <p class="lead" data-i18n="lead">Парфюмы, косметика и средства ухода ESSENS по ценам официального каталога.</p>
+      <a href="#catalog" class="btn" data-i18n="cta">Перейти в каталог</a>
     </div>
     <div class="hero-pics" id="heroPics"></div>
   </div>
 </section>
 
 <main class="wrap" id="catalog">
-  <h2 class="section-title">Каталог</h2>
+  <h2 class="section-title" data-i18n="catalog">Каталог</h2>
   <div class="toolbar">
     <div class="chips" id="chips"></div>
     <select id="sort">
-      <option value="pop">Сначала популярные</option>
-      <option value="asc">Сначала дешевле</option>
-      <option value="desc">Сначала дороже</option>
-      <option value="name">По названию</option>
+      <option value="pop" data-i18n="sort_pop">Сначала популярные</option>
+      <option value="asc" data-i18n="sort_asc">Сначала дешевле</option>
+      <option value="desc" data-i18n="sort_desc">Сначала дороже</option>
+      <option value="name" data-i18n="sort_name">По названию</option>
     </select>
   </div>
   <p class="found" id="found"></p>
@@ -52,27 +53,28 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p><b>Aroma Shop</b> — независимый консультант. Цены и фото товаров взяты с essens.kg и могут меняться.</p>
-    <p>Это не официальный сайт ESSENS.</p>
+    <p data-i18n-html="footer1"><b>Aroma Shop</b> — независимый консультант.</p>
+    <p data-i18n="footer2">Это не официальный сайт ESSENS.</p>
   </div>
 </footer>
 
 <div class="overlay" id="overlay"></div>
-<aside class="drawer" id="drawer" aria-label="Корзина">
+<aside class="drawer" id="drawer" data-i18n-aria="cart" aria-label="Корзина">
   <div class="drawer-head">
-    <h3>Корзина</h3>
-    <button id="closeCart" class="x" aria-label="Закрыть">×</button>
+    <h3 data-i18n="cart">Корзина</h3>
+    <button id="closeCart" class="x" data-i18n-aria="close" aria-label="Закрыть">×</button>
   </div>
   <div class="drawer-body" id="cartItems"></div>
   <div class="drawer-foot">
-    <div class="total"><span>Итого</span><b id="cartTotal">0 с</b></div>
-    <button class="btn full" id="checkout">Оформить заказ в WhatsApp</button>
+    <div class="total"><span data-i18n="total">Итого</span><b id="cartTotal">0 с</b></div>
+    <button class="btn full" id="checkout" data-i18n="checkout">Оформить заказ в WhatsApp</button>
   </div>
 </aside>
 
-<div class="toast" id="toast">Добавлено в корзину</div>
+<div class="toast" id="toast" data-i18n="toast">Добавлено в корзину</div>
 
 <script src="products.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
