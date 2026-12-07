@@ -1,5 +1,8 @@
 // Номер WhatsApp для заказов (в международном формате, без +)
 const WHATSAPP = "996700000000";
+// Скидка для зарегистрированных покупателей
+const MEMBER_DISCOUNT = 0.4;
+const memberPrice = (price) => Math.round(price * (1 - MEMBER_DISCOUNT));
 
 const products = window.PRODUCTS || [];
 const I18N = window.I18N;
@@ -110,6 +113,7 @@ function render() {
         <div class="stars">★★★★★<small>(${p.reviews})</small></div>
         <div class="cat">${esc(pcat(p))}</div>
         <div class="name" title="${n}">${n}</div>
+        <a class="member" href="#join">${esc(t("member"))}: <b>${fmt(memberPrice(p.price))}</b></a>
         <div class="card-foot">
           <span class="price">${fmt(p.price)}</span>
           <button class="add" data-id="${p.id}">${esc(t("add"))}</button>
@@ -189,8 +193,23 @@ $("#checkout").onclick = () => {
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
 };
 
+$("#copyDist").onclick = async () => {
+  const num = $("#distNum").textContent.trim();
+  try {
+    await navigator.clipboard.writeText(num);
+  } catch {
+    const r = document.createRange();
+    r.selectNodeContents($("#distNum"));
+    getSelection().removeAllRanges();
+    getSelection().addRange(r);
+    document.execCommand("copy");
+  }
+  toast(t("copied"));
+};
+
 let tId;
-function toast() {
+function toast(msg) {
+  $("#toast").textContent = msg || t("toast");
   $("#toast").classList.add("show");
   clearTimeout(tId);
   tId = setTimeout(() => $("#toast").classList.remove("show"), 1400);
