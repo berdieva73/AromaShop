@@ -89,6 +89,13 @@
   <div class="drawer-body" id="cartItems"></div>
   <div class="drawer-foot">
     <div class="total"><span data-i18n="total">Итого</span><b id="cartTotal">0 с</b></div>
+    <div id="payBox" class="pay-box" hidden>
+      <button class="btn full btn-card" id="payCard">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+        <span data-i18n="pay_card">Оплатить картой</span>
+      </button>
+      <p class="pay-note"><b data-i18n="pay_test">Тестовый режим Stripe</b> · <span data-i18n="pay_test_card">карта</span> 4242 4242 4242 4242</p>
+    </div>
     <button class="btn full" id="checkout" data-i18n="checkout">Оформить заказ в WhatsApp</button>
   </div>
 </aside>

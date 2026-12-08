@@ -1,5 +1,5 @@
 // Товары и цены с essens.kg (снимок от 07.12.2026)
-window.PRODUCTS = [
+const PRODUCTS = [
     {
         "id":  1,
         "name":  "Туалетная вода для девочек – Яркая Звезда",
@@ -865,3 +865,7 @@ window.PRODUCTS = [
         "reviews":  169
     }
 ];
+
+// Общий файл: для браузера (window.PRODUCTS) и для серверной функции оплаты (require)
+if (typeof window !== "undefined") window.PRODUCTS = PRODUCTS;
+if (typeof module !== "undefined") module.exports = PRODUCTS;

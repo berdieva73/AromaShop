@@ -193,6 +193,55 @@ $("#checkout").onclick = () => {
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
 };
 
+// ---------- Оплата картой: Stripe Checkout (тестовый режим) ----------
+// Работает только там, где есть серверная функция Netlify. На GitHub Pages её нет,
+// поэтому кнопка показывается, только если функция отвечает.
+const PAY_API = "/.netlify/functions/create-checkout";
+
+fetch(PAY_API, { method: "GET" })
+  .then((r) => { if (r.status === 405) $("#payBox").hidden = false; })
+  .catch(() => {});
+
+$("#payCard").onclick = async () => {
+  const items = cartItems().map(({ p, q }) => ({ id: p.id, qty: q }));
+  if (!items.length) return toast(t("cart_empty"));
+  const btn = $("#payCard");
+  btn.disabled = true;
+  try {
+    const r = await fetch(PAY_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items, lang }),
+    });
+    const data = await r.json();
+    if (!r.ok || !data.url) throw new Error(data.error || "error");
+    location.href = data.url; // страница оплаты Stripe
+  } catch (e) {
+    console.error("Payment error:", e);
+    toast(t("pay_error"));
+    btn.disabled = false;
+  }
+};
+
+// Вернулись со Stripe кнопкой «Назад» — страница из кэша, кнопку снова включаем
+window.addEventListener("pageshow", () => { $("#payCard").disabled = false; });
+
+// Возврат со Stripe: ?paid=1 — успех, ?paid=0 — отмена
+(function paymentResult() {
+  const paid = new URLSearchParams(location.search).get("paid");
+  if (paid === null) return;
+  history.replaceState(null, "", location.pathname);
+  if (paid === "1") {
+    cart = {};
+    saveCart();
+  }
+  const box = document.createElement("div");
+  box.className = "notice " + (paid === "1" ? "ok" : "warn");
+  box.innerHTML = `<span>${esc(t(paid === "1" ? "paid_ok" : "paid_cancel"))}</span><button aria-label="×">×</button>`;
+  box.querySelector("button").onclick = () => box.remove();
+  document.body.appendChild(box);
+})();
+
 $("#copyDist").onclick = async () => {
   const num = $("#distNum").textContent.trim();
   try {
@@ -212,7 +261,7 @@ function toast(msg) {
   $("#toast").textContent = msg || t("toast");
   $("#toast").classList.add("show");
   clearTimeout(tId);
-  tId = setTimeout(() => $("#toast").classList.remove("show"), 1400);
+  tId = setTimeout(() => $("#toast").classList.remove("show"), msg ? 2600 : 1400);
 }
 
 setLang(lang);

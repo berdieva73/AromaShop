@@ -3,6 +3,11 @@
   publish = "."
   command = ""
 
+# Серверная функция оплаты Stripe (netlify/functions/create-checkout.js)
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
 [[headers]]
   for = "/*"
   [headers.values]
