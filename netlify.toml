@@ -1,0 +1,16 @@
+# Настройки Netlify: статический сайт без сборки, публикуется корень репозитория
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Данные товаров и скрипты обновляются при каждом деплое — не кэшируем надолго
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
