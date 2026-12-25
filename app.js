@@ -1,7 +1,7 @@
 // Номер WhatsApp для заказов (в международном формате, без +)
 const WHATSAPP = "996705405494"; // 0705 405 494
 // Скидка для зарегистрированных покупателей
-const MEMBER_DISCOUNT = 0.4;
+const MEMBER_DISCOUNT = 0.2;
 const memberPrice = (price) => Math.round(price * (1 - MEMBER_DISCOUNT));
 
 const products = window.PRODUCTS || [];
@@ -116,7 +116,9 @@ function render() {
         <a class="member" href="#join">${esc(t("member"))}: <b>${fmt(memberPrice(p.price))}</b></a>
         <div class="card-foot">
           <span class="price">${fmt(p.price)}</span>
-          <button class="add" data-id="${p.id}">${esc(t("add"))}</button>
+          ${p.inStock === false
+            ? `<button class="add" disabled>${esc(t("out_of_stock"))}</button>`
+            : `<button class="add" data-id="${p.id}">${esc(t("add"))}</button>`}
         </div>
       </article>`;
         })
@@ -135,7 +137,7 @@ $("#grid").addEventListener("click", (e) => {
 const cartItems = () =>
   Object.entries(cart)
     .map(([id, q]) => ({ p: products.find((x) => x.id == id), q }))
-    .filter((x) => x.p);
+    .filter((x) => x.p && x.p.inStock !== false); // товары «нет в наличии» в заказ не попадают
 
 function saveCart() {
   localStorage.setItem("cart", JSON.stringify(cart));

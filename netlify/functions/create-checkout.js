@@ -32,6 +32,7 @@ function buildLineItems(items) {
     const p = PRODUCTS.find((x) => x.id === Number(id));
     const q = Number(qty);
     if (!p) throw new Error("unknown_product");
+    if (p.inStock === false) throw new Error("out_of_stock");
     if (!Number.isInteger(q) || q < 1 || q > MAX_QTY) throw new Error("bad_qty");
     return {
       quantity: q,
