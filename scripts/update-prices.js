@@ -148,6 +148,12 @@ async function main() {
     process.exit(1);
   }
 
+  // Ничего не изменилось — файл не трогаем (чтобы не было пустых коммитов)
+  if (JSON.stringify(products) === JSON.stringify(JSON.parse(m[1]))) {
+    console.log("products.js не изменён.");
+    return;
+  }
+
   const date = new Date().toLocaleDateString("ru-RU", { timeZone: "Asia/Bishkek" });
   const header =
     `// Товары с essens.kg (цены проверены ${date}, scripts/update-prices.js).\n` +
