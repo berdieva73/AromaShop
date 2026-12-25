@@ -113,7 +113,6 @@ function render() {
         <div class="stars">★★★★★<small>(${p.reviews})</small></div>
         <div class="cat">${esc(pcat(p))}</div>
         <div class="name" title="${n}">${n}</div>
-        <a class="member" href="#join">${esc(t("member"))}: <b>${fmt(memberPrice(p.price))}</b></a>
         <div class="card-foot">
           <span class="price">${fmt(p.price)}</span>
           ${p.inStock === false
