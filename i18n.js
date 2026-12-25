@@ -11,7 +11,6 @@ window.I18N = {
   ru: {
     title: "Максаткан ESSENS — парфюмерия и косметика ESSENS в Кыргызстане",
     currency: "с",
-    topbar: "Бесплатная доставка по Бишкеку от 5 000 с · Заказ через WhatsApp",
     search: "Поиск товара, например w187 или крем",
     cart_aria: "Корзина",
     eyebrow: "Парфюмерия · Уход · Здоровье",
@@ -55,7 +54,6 @@ window.I18N = {
   en: {
     title: "Maksatkan ESSENS — ESSENS perfumes and cosmetics in Kyrgyzstan",
     currency: "KGS",
-    topbar: "Free delivery in Bishkek on orders over 5,000 KGS · Order via WhatsApp",
     search: "Search products, e.g. w187 or cream",
     cart_aria: "Cart",
     eyebrow: "Perfume · Care · Health",
@@ -99,7 +97,6 @@ window.I18N = {
   ky: {
     title: "Максаткан ESSENS — Кыргызстандагы ESSENS парфюмериясы жана косметикасы",
     currency: "сом",
-    topbar: "Бишкек боюнча 5 000 сомдон ашкан заказга акысыз жеткирүү · WhatsApp аркылуу заказ",
     search: "Товар издөө, мисалы w187 же крем",
     cart_aria: "Себет",
     eyebrow: "Парфюмерия · Кам көрүү · Ден соолук",
@@ -143,7 +140,6 @@ window.I18N = {
   uz: {
     title: "Maksatkan ESSENS — Qirg‘izistonda ESSENS parfyumeriyasi va kosmetikasi",
     currency: "KGS",
-    topbar: "Bishkek bo‘ylab 5 000 KGS dan ortiq buyurtmalarga bepul yetkazib berish · WhatsApp orqali buyurtma",
     search: "Mahsulot qidirish, masalan w187 yoki krem",
     cart_aria: "Savat",
     eyebrow: "Parfyumeriya · Parvarish · Salomatlik",
@@ -187,7 +183,6 @@ window.I18N = {
   kk: {
     title: "Максаткан ESSENS — Қырғызстандағы ESSENS парфюмериясы мен косметикасы",
     currency: "KGS",
-    topbar: "Бішкек бойынша 5 000 KGS-тен асатын тапсырысқа тегін жеткізу · WhatsApp арқылы тапсырыс",
     search: "Тауар іздеу, мысалы w187 немесе крем",
     cart_aria: "Себет",
     eyebrow: "Парфюмерия · Күтім · Денсаулық",

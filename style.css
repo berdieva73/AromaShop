@@ -8,7 +8,6 @@ img{max-width:100%;display:block}
 button,select,input{font:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 
-.topbar{background:var(--navy);color:#fff;text-align:center;font-size:.85rem;padding:8px 12px}
 .header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:20px;height:68px}
 .logo{font-size:1.6rem;font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:-.5px}
