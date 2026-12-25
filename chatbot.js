@@ -1,6 +1,6 @@
 // Чат-бот Максаткан ESSENS: отвечает на частые вопросы и ищет товары.
 // Работает прямо в браузере, без сервера. Использует products, t, fmt, pname,
-// memberPrice, cart, saveCart, toast, lang и WHATSAPP из app.js.
+// cart, saveCart, toast, lang и WHATSAPP из app.js.
 
 const DIST_NUMBER = "950159356";
 const INSTAGRAM = "essens_bussines";
@@ -13,7 +13,7 @@ const BOT = {
     quick: { discount: "Скидка 20%", register: "Регистрация", order: "Как заказать", delivery: "Доставка", find: "Найти товар", contact: "Связаться" },
     greet: "Здравствуйте! Я помощник Максаткан ESSENS. Подскажу цены, расскажу про скидку 20% и как оформить заказ. Выберите вопрос ниже или напишите код аромата, например w187.",
     hello: "Здравствуйте! Чем могу помочь?",
-    discount: "После регистрации в ESSENS все товары дешевле на 20%. Например, парфюм за {p} будет стоить {m}.",
+    discount: "После регистрации в ESSENS все товары дешевле на 20%.",
     register: "Для регистрации укажите номер дистрибьютора <b>{d}</b>. Если нужна помощь с регистрацией, напишите в Instagram @{i}.",
     order: "Нажмите «В корзину» у нужных товаров, откройте корзину (значок справа вверху) и нажмите «Оформить заказ в WhatsApp». Список товаров и сумма отправятся консультанту автоматически.",
     delivery: "Условия и сроки доставки зависят от города. Уточните их у консультанта в WhatsApp или Instagram:",
@@ -31,7 +31,7 @@ const BOT = {
     quick: { discount: "20% discount", register: "Registration", order: "How to order", delivery: "Delivery", find: "Find a product", contact: "Contact" },
     greet: "Hi! I'm the Maksatkan ESSENS assistant. I can tell you prices, explain the 20% discount and how to order. Pick a question below or type a perfume code, e.g. w187.",
     hello: "Hello! How can I help?",
-    discount: "After registering with ESSENS, every product is 20% cheaper. For example, a perfume priced {p} will cost {m}.",
+    discount: "After registering with ESSENS, every product is 20% cheaper.",
     register: "To register, enter distributor number <b>{d}</b>. If you need help signing up, message @{i} on Instagram.",
     order: "Tap “Add to cart” on the products you want, open the cart (icon at the top right) and tap “Order via WhatsApp”. The product list and total are sent to the consultant automatically.",
     delivery: "Delivery terms and times depend on your city. Please check with the consultant on WhatsApp or Instagram:",
@@ -49,7 +49,7 @@ const BOT = {
     quick: { discount: "20% арзандатуу", register: "Катталуу", order: "Кантип заказ берем", delivery: "Жеткирүү", find: "Товар табуу", contact: "Байланышуу" },
     greet: "Саламатсызбы! Мен Максаткан ESSENS жардамчысымын. Бааларды айтып, 20% арзандатуу жана заказ берүү тууралуу түшүндүрөм. Төмөндөн суроо тандаңыз же жыттын кодун жазыңыз, мисалы w187.",
     hello: "Саламатсызбы! Эмне жардам керек?",
-    discount: "ESSENS'ке катталгандан кийин бардык товарлар 20% арзан болот. Мисалы, {p} турган парфюм {m} болот.",
+    discount: "ESSENS'ке катталгандан кийин бардык товарлар 20% арзан болот.",
     register: "Катталуу үчүн дистрибьютордун номерин көрсөтүңүз: <b>{d}</b>. Катталууда жардам керек болсо, Instagram'дагы @{i} барагына жазыңыз.",
     order: "Керектүү товарлардагы «Себетке» баскычын басыңыз, себетти ачыңыз (жогорку оң бурчтагы белги) жана «WhatsApp аркылуу заказ берүү» баскычын басыңыз. Товарлардын тизмеси жана суммасы консультантка өзү жөнөтүлөт.",
     delivery: "Жеткирүүнүн шарттары жана мөөнөтү шаарга жараша болот. Консультанттан WhatsApp же Instagram аркылуу сураңыз:",
@@ -67,7 +67,7 @@ const BOT = {
     quick: { discount: "20% chegirma", register: "Ro‘yxatdan o‘tish", order: "Qanday buyurtma beraman", delivery: "Yetkazib berish", find: "Mahsulot topish", contact: "Bog‘lanish" },
     greet: "Assalomu alaykum! Men Maksatkan ESSENS yordamchisiman. Narxlarni aytaman, 20% chegirma va buyurtma berish haqida tushuntiraman. Quyidan savol tanlang yoki atir kodini yozing, masalan w187.",
     hello: "Assalomu alaykum! Qanday yordam bera olaman?",
-    discount: "ESSENS’da ro‘yxatdan o‘tgach, barcha mahsulotlar 20% arzon bo‘ladi. Masalan, {p} turadigan atir {m} bo‘ladi.",
+    discount: "ESSENS’da ro‘yxatdan o‘tgach, barcha mahsulotlar 20% arzon bo‘ladi.",
     register: "Ro‘yxatdan o‘tish uchun distribyutor raqamini kiriting: <b>{d}</b>. Yordam kerak bo‘lsa, Instagram’dagi @{i} sahifasiga yozing.",
     order: "Kerakli mahsulotlarda «Savatga» tugmasini bosing, savatni oching (yuqori o‘ng burchakdagi belgi) va «WhatsApp orqali buyurtma berish» tugmasini bosing. Mahsulotlar ro‘yxati va summasi maslahatchiga avtomatik yuboriladi.",
     delivery: "Yetkazib berish shartlari va muddati shaharga bog‘liq. Maslahatchidan WhatsApp yoki Instagram orqali so‘rang:",
@@ -85,7 +85,7 @@ const BOT = {
     quick: { discount: "20% жеңілдік", register: "Тіркелу", order: "Қалай тапсырыс беремін", delivery: "Жеткізу", find: "Тауар табу", contact: "Байланысу" },
     greet: "Сәлеметсіз бе! Мен Максаткан ESSENS көмекшісімін. Бағаларды айтып, 20% жеңілдік пен тапсырыс беру туралы түсіндіремін. Төменнен сұрақ таңдаңыз немесе иіс кодын жазыңыз, мысалы w187.",
     hello: "Сәлеметсіз бе! Немен көмектесе аламын?",
-    discount: "ESSENS-ке тіркелгеннен кейін барлық тауарлар 20% арзандайды. Мысалы, {p} тұратын парфюм {m} болады.",
+    discount: "ESSENS-ке тіркелгеннен кейін барлық тауарлар 20% арзандайды.",
     register: "Тіркелу үшін дистрибьютор нөмірін көрсетіңіз: <b>{d}</b>. Тіркелуге көмек керек болса, Instagram-дағы @{i} парақшасына жазыңыз.",
     order: "Керекті тауарлардағы «Себетке» батырмасын басыңыз, себетті ашыңыз (жоғарғы оң жақтағы белгі) және «WhatsApp арқылы тапсырыс беру» батырмасын басыңыз. Тауарлар тізімі мен сомасы кеңесшіге автоматты түрде жіберіледі.",
     delivery: "Жеткізу шарттары мен мерзімі қалаға байланысты. Кеңесшіден WhatsApp немесе Instagram арқылы сұраңыз:",
@@ -110,7 +110,7 @@ const INTENTS = [
 
 const bt = (k) => (BOT[lang] || BOT.ru)[k];
 const fill = (s) =>
-  s.replace("{p}", fmt(2500)).replace("{m}", fmt(memberPrice(2500))).replace("{d}", DIST_NUMBER).replace("{i}", INSTAGRAM);
+  s.replace("{d}", DIST_NUMBER).replace("{i}", INSTAGRAM);
 
 // ---------- Разметка ----------
 const root = document.createElement("div");
