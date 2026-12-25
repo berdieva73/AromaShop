@@ -106,12 +106,12 @@ function render() {
           const n = esc(pname(p));
           return `
       <article class="card">
-        <div class="pic"><img src="${p.img}" alt="${n}" loading="lazy"></div>
+        <div class="pic"><img src="${p.img}" alt="${n}" loading="lazy">${p.oldPrice ? `<span class="sale-badge">−${Math.round((1 - p.price / p.oldPrice) * 100)}%</span>` : ""}</div>
         <div class="stars">★★★★★<small>(${p.reviews})</small></div>
         <div class="cat">${esc(pcat(p))}</div>
         <div class="name" title="${n}">${n}</div>
         <div class="card-foot">
-          <span class="price">${fmt(p.price)}</span>
+          <span class="price${p.oldPrice ? " is-sale" : ""}">${p.oldPrice ? `<s>${fmt(p.oldPrice)}</s> ` : ""}${fmt(p.price)}</span>
           ${p.inStock === false
             ? `<button class="add" disabled>${esc(t("out_of_stock"))}</button>`
             : `<button class="add" data-id="${p.id}">${esc(t("add"))}</button>`}

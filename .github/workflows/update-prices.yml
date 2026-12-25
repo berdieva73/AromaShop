@@ -1,0 +1,53 @@
+# Автоматически сверяет цены и акции с essens.kg и обновляет сайт.
+# Запускается 2 раза в день (03:00 и 15:00 по Бишкеку) и вручную:
+# GitHub → Actions → «Обновить цены с essens.kg» → Run workflow.
+name: Обновить цены с essens.kg
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # 03:00 Бишкек
+    - cron: "0 9 * * *"  # 15:00 Бишкек
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update-prices.js
+      - .github/workflows/update-prices.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Сверить цены с essens.kg
+        run: node scripts/update-prices.js
+
+      - name: Сохранить изменения
+        run: |
+          if git diff --quiet products.js; then
+            echo "Цены не изменились."
+            exit 0
+          fi
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.js
+          git commit -m "Цены обновлены с essens.kg"
+          git push
+          # на всякий случай явно пересобираем GitHub Pages
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}

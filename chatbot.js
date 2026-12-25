@@ -184,7 +184,7 @@ function productCards(list) {
       <img src="${p.img}" alt="">
       <div>
         <div class="mini-n">${esc(pname(p))}</div>
-        <div class="mini-p">${fmt(p.price)}</div>
+        <div class="mini-p">${p.oldPrice ? `<s>${fmt(p.oldPrice)}</s> <span class="sale">${fmt(p.price)}</span>` : fmt(p.price)}</div>
         ${p.inStock === false ? `<span class="mini-oos">${esc(t("out_of_stock"))}</span>` : `<button class="mini-add" data-add="${p.id}">${esc(t("add"))}</button>`}
       </div>
     </div>`
