@@ -1,4 +1,4 @@
-// Товары с essens.kg (цены проверены 25.12.2026, scripts/update-prices.js).
+// Товары с essens.kg (цены проверены 29.12.2026, scripts/update-prices.js).
 // Цены на духи — цены партнёра: классика 2500, премиум 3000, люкс 4000 сом (поле tier).
 // Во время акции essens.kg: price — цена со скидкой, oldPrice — обычная цена.
 const PRODUCTS = [
@@ -880,7 +880,8 @@ const PRODUCTS = [
     "price": 1650,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/ave104_AVE_hydrating_face_cream_01.jpg",
     "reviews": 573,
-    "url": "https://www.essens.kg/uvlazhnyayushtiy-krem-dlya-litsa-d299073/"
+    "url": "https://www.essens.kg/uvlazhnyayushtiy-krem-dlya-litsa-d299073/",
+    "inStock": false
   },
   {
     "id": 93,
