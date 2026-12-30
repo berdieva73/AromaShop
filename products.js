@@ -1,4 +1,4 @@
-// Товары с essens.kg (цены проверены 29.12.2026, scripts/update-prices.js).
+// Товары с essens.kg (цены проверены 30.12.2026, scripts/update-prices.js).
 // Цены на духи — цены партнёра: классика 2500, премиум 3000, люкс 4000 сом (поле tier).
 // Во время акции essens.kg: price — цена со скидкой, oldPrice — обычная цена.
 const PRODUCTS = [
@@ -1050,7 +1050,8 @@ const PRODUCTS = [
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/perfume-w.png",
     "reviews": 0,
     "url": "https://www.essens.kg/duhi-zhenshtin-w133-d19748/",
-    "tier": "classic"
+    "tier": "classic",
+    "inStock": false
   },
   {
     "id": 111,
