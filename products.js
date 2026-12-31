@@ -1,4 +1,4 @@
-// Товары с essens.kg (цены проверены 30.12.2026, scripts/update-prices.js).
+// Товары с essens.kg (цены проверены 31.12.2026, scripts/update-prices.js).
 // Цены на духи — цены партнёра: классика 2500, премиум 3000, люкс 4000 сом (поле tier).
 // Во время акции essens.kg: price — цена со скидкой, oldPrice — обычная цена.
 const PRODUCTS = [
@@ -136,7 +136,6 @@ const PRODUCTS = [
     "price": 1860,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch21.jpg",
     "reviews": 40,
-    "inStock": false,
     "url": "https://www.essens.kg/nabor-kremov-dlya-ruk-i-nog-d290265/"
   },
   {
@@ -504,7 +503,6 @@ const PRODUCTS = [
     "price": 900,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/hc01.png",
     "reviews": 117,
-    "inStock": false,
     "url": "https://www.essens.kg/krem-dlya-ruk-d129545/"
   },
   {
@@ -880,8 +878,7 @@ const PRODUCTS = [
     "price": 1650,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/ave104_AVE_hydrating_face_cream_01.jpg",
     "reviews": 573,
-    "url": "https://www.essens.kg/uvlazhnyayushtiy-krem-dlya-litsa-d299073/",
-    "inStock": false
+    "url": "https://www.essens.kg/uvlazhnyayushtiy-krem-dlya-litsa-d299073/"
   },
   {
     "id": 93,
