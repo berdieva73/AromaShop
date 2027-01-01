@@ -1,4 +1,4 @@
-// Товары с essens.kg (цены проверены 31.12.2026, scripts/update-prices.js).
+// Товары с essens.kg (цены проверены 01.01.2027, scripts/update-prices.js).
 // Цены на духи — цены партнёра: классика 2500, премиум 3000, люкс 4000 сом (поле tier).
 // Во время акции essens.kg: price — цена со скидкой, oldPrice — обычная цена.
 const PRODUCTS = [
@@ -6,7 +6,7 @@ const PRODUCTS = [
     "id": 1,
     "name": "Туалетная вода для девочек – Яркая Звезда",
     "cat": "Для детей",
-    "price": 1620,
+    "price": 1845,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/g10150_Kids-perfume_star_GIRL.png",
     "reviews": 49,
     "url": "https://www.essens.kg/tualetnaya-voda-dlya-devochek-yarkaya-zvezda-d316441/"
@@ -15,7 +15,7 @@ const PRODUCTS = [
     "id": 2,
     "name": "Aloe vera Набор",
     "cat": "Aloe vera",
-    "price": 3365,
+    "price": 3780,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch54.jpg",
     "reviews": 6,
     "url": "https://www.essens.kg/aloe-vera-nabor-d355161/"
@@ -24,7 +24,7 @@ const PRODUCTS = [
     "id": 3,
     "name": "Дуэт средств с алоэ",
     "cat": "Aloe vera",
-    "price": 1690,
+    "price": 1890,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch79%20Aloe%20Care%20Duo.jpg",
     "reviews": 10,
     "url": "https://www.essens.kg/duet-sredstv-s-aloe-d498363/"
@@ -33,7 +33,7 @@ const PRODUCTS = [
     "id": 4,
     "name": "Туалетная вода для мальчиков – Мистическая луна",
     "cat": "Для детей",
-    "price": 1620,
+    "price": 1845,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/b00150_Kids-perfume_moon_BOY.png",
     "reviews": 38,
     "url": "https://www.essens.kg/tualetnaya-voda-dlya-malychikov-misticheskaya-d316442/"
@@ -42,7 +42,7 @@ const PRODUCTS = [
     "id": 5,
     "name": "Аромат для дома – Величественный король",
     "cat": "Home Perfume",
-    "price": 2695,
+    "price": 3025,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/hps11_02.jpg",
     "reviews": 22,
     "url": "https://www.essens.kg/aromat-dlya-doma-velichestvenniy-koroly-d416242/"
@@ -51,7 +51,7 @@ const PRODUCTS = [
     "id": 6,
     "name": "Мягкий Спрей с Алоэ Вера - набор",
     "cat": "Aloe vera",
-    "price": 4730,
+    "price": 5355,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/AVE61_65_66_soft_spray_NEW_all.jpg",
     "reviews": 30,
     "url": "https://www.essens.kg/myagkiy-sprey-s-aloe-vera-nabor-d341439/"
@@ -60,7 +60,7 @@ const PRODUCTS = [
     "id": 7,
     "name": "Набор для здоровья Vitassens",
     "cat": "Vitassens",
-    "price": 3525,
+    "price": 3960,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch67.jpg",
     "reviews": 12,
     "url": "https://www.essens.kg/nabor-dlya-zdorovyya-vitassens-d402008/"
@@ -69,7 +69,7 @@ const PRODUCTS = [
     "id": 8,
     "name": "Тимьяновый крем",
     "cat": "Vitassens",
-    "price": 1785,
+    "price": 1995,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/vit_thyme01.jpg",
     "reviews": 84,
     "url": "https://www.essens.kg/timyyanoviy-krem-d354893/"
@@ -78,7 +78,7 @@ const PRODUCTS = [
     "id": 9,
     "name": "Удлиняющая тушь для ресниц - Royal Blue",
     "cat": "MUST HAVE EDITION",
-    "price": 1800,
+    "price": 1995,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/extrav04_blue01.jpg",
     "reviews": 37,
     "url": "https://www.essens.kg/udlinyayushtaya-tushy-dlya-resnits-royal-blue-d363843/"
@@ -87,7 +87,7 @@ const PRODUCTS = [
     "id": 10,
     "name": "Жидкая подводка для глаз — черная",
     "cat": "MUST HAVE EDITION",
-    "price": 1000,
+    "price": 1125,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/leliner01_01.jpg",
     "reviews": 74,
     "url": "https://www.essens.kg/zhidkaya-podvodka-dlya-glaz-chernaya-d521509/"
@@ -96,7 +96,7 @@ const PRODUCTS = [
     "id": 11,
     "name": "Антиоксидантная тканевая маска",
     "cat": "MUST HAVE EDITION",
-    "price": 360,
+    "price": 390,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/mhe15_01.jpg",
     "reviews": 101,
     "url": "https://www.essens.kg/antioksidantnaya-tkanevaya-maska-d461365/"
@@ -105,7 +105,7 @@ const PRODUCTS = [
     "id": 12,
     "name": "Набор Clean Girl",
     "cat": "MUST HAVE EDITION",
-    "price": 4545,
+    "price": 5055,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch88_Clean_Girl_Combo_mockup.jpg",
     "reviews": 3,
     "url": "https://www.essens.kg/nabor-clean-girl-d533211/"
@@ -114,7 +114,7 @@ const PRODUCTS = [
     "id": 13,
     "name": "Canassens согревающий гель",
     "cat": "Canassens",
-    "price": 1785,
+    "price": 1995,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Canassens_warming01.jpg",
     "reviews": 111,
     "url": "https://www.essens.kg/canassens-sogrevayushtiy-gely-d341378/"
@@ -123,7 +123,7 @@ const PRODUCTS = [
     "id": 14,
     "name": "Canassens охлаждающий гель",
     "cat": "Canassens",
-    "price": 1785,
+    "price": 1995,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Canassens_cooling01.jpg",
     "reviews": 66,
     "inStock": false,
@@ -133,7 +133,7 @@ const PRODUCTS = [
     "id": 15,
     "name": "Набор кремов для рук и ног",
     "cat": "Hand & Foot Care",
-    "price": 1860,
+    "price": 2085,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch21.jpg",
     "reviews": 40,
     "url": "https://www.essens.kg/nabor-kremov-dlya-ruk-i-nog-d290265/"
@@ -182,7 +182,7 @@ const PRODUCTS = [
     "id": 20,
     "name": "Набор «Веселье и увлажнение»",
     "cat": "НОВОГОДНЕЕ ПРЕДЛОЖЕНИЕ",
-    "price": 780,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch81.jpg",
     "reviews": 7,
     "url": "https://www.essens.kg/nabor-veselye-i-uvlazhnenie-d498491/"
@@ -191,7 +191,7 @@ const PRODUCTS = [
     "id": 21,
     "name": "Набор Canassens ",
     "cat": "Canassens",
-    "price": 3570,
+    "price": 3990,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setherb1_01.jpg",
     "reviews": 86,
     "inStock": false,
@@ -491,7 +491,7 @@ const PRODUCTS = [
     "id": 51,
     "name": "Крем для ног",
     "cat": "Hand & Foot Care",
-    "price": 960,
+    "price": 1080,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/fc01.jpg",
     "reviews": 220,
     "url": "https://www.essens.kg/krem-dlya-nog-d129876/"
@@ -500,7 +500,7 @@ const PRODUCTS = [
     "id": 52,
     "name": "Kрем для рук",
     "cat": "Hand & Foot Care",
-    "price": 900,
+    "price": 1005,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/hc01.png",
     "reviews": 117,
     "url": "https://www.essens.kg/krem-dlya-ruk-d129545/"
@@ -509,7 +509,7 @@ const PRODUCTS = [
     "id": 53,
     "name": "Лимитированный крем для рук - Рождество",
     "cat": "Hand & Foot Care",
-    "price": 420,
+    "price": 465,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/hc03.jpg",
     "reviews": 23,
     "url": "https://www.essens.kg/limitirovanniy-krem-dlya-ruk-rozhdestvo-d210794/"
@@ -518,7 +518,7 @@ const PRODUCTS = [
     "id": 54,
     "name": "Набор кремов для рук",
     "cat": "Hand & Foot Care",
-    "price": 1560,
+    "price": 1740,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/hc91.png",
     "reviews": 68,
     "url": "https://www.essens.kg/nabor-kremov-dlya-ruk-d129558/"
@@ -527,7 +527,7 @@ const PRODUCTS = [
     "id": 55,
     "name": "Женский парфюмированный набор w107",
     "cat": "Для женщин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setw107t_01.jpg",
     "reviews": 11,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w107-d411006/"
@@ -536,7 +536,7 @@ const PRODUCTS = [
     "id": 56,
     "name": "Женский парфюмированный набор w141",
     "cat": "Для женщин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setw141t_01.jpg",
     "reviews": 11,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w141-d411009/"
@@ -545,7 +545,7 @@ const PRODUCTS = [
     "id": 57,
     "name": "Женский парфюмированный набор w171",
     "cat": "Для женщин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setw171t_01.jpg",
     "reviews": 3,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w171-d411014/"
@@ -554,7 +554,7 @@ const PRODUCTS = [
     "id": 58,
     "name": "Женский парфюмированный набор w184",
     "cat": "Для женщин",
-    "price": 3800,
+    "price": 4380,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/W184_set01.jpg",
     "reviews": 8,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w184-d363340/"
@@ -563,7 +563,7 @@ const PRODUCTS = [
     "id": 59,
     "name": "Женский парфюмированный набор w187",
     "cat": "Для женщин",
-    "price": 3800,
+    "price": 4380,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/W187_set01.jpg",
     "reviews": 4,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w187-d363343/"
@@ -572,7 +572,7 @@ const PRODUCTS = [
     "id": 60,
     "name": "Женский парфюмированный набор w188",
     "cat": "Для женщин",
-    "price": 3800,
+    "price": 4380,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/W188_set01.jpg",
     "reviews": 15,
     "url": "https://www.essens.kg/zhenskiy-parfyumirovanniy-nabor-w188-d363344/"
@@ -581,7 +581,7 @@ const PRODUCTS = [
     "id": 61,
     "name": "Мужской парфюмированный набор m007",
     "cat": "Для мужчин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setm007t_01.jpg",
     "reviews": 4,
     "url": "https://www.essens.kg/muzhskoy-parfyumirovanniy-nabor-m007-d411003/"
@@ -590,7 +590,7 @@ const PRODUCTS = [
     "id": 62,
     "name": "Мужской парфюмированный набор m008",
     "cat": "Для мужчин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setm008t_01.jpg",
     "reviews": 2,
     "url": "https://www.essens.kg/muzhskoy-parfyumirovanniy-nabor-m008-d410999/"
@@ -599,7 +599,7 @@ const PRODUCTS = [
     "id": 63,
     "name": "Мужской парфюмированный набор m025",
     "cat": "Для мужчин",
-    "price": 3530,
+    "price": 4095,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setm025t_01.jpg",
     "reviews": 1,
     "url": "https://www.essens.kg/muzhskoy-parfyumirovanniy-nabor-m025-d411001/"
@@ -608,7 +608,7 @@ const PRODUCTS = [
     "id": 64,
     "name": "Мужской парфюмированный набор m042",
     "cat": "Для мужчин",
-    "price": 3800,
+    "price": 4380,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/M042_set01.jpg",
     "reviews": 3,
     "url": "https://www.essens.kg/muzhskoy-parfyumirovanniy-nabor-m042-d363335/"
@@ -617,7 +617,7 @@ const PRODUCTS = [
     "id": 65,
     "name": "Мужской парфюмированный набор m045",
     "cat": "Для мужчин",
-    "price": 3800,
+    "price": 4380,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/M045_set01.jpg",
     "reviews": 9,
     "url": "https://www.essens.kg/muzhskoy-parfyumirovanniy-nabor-m045-d363338/"
@@ -626,7 +626,7 @@ const PRODUCTS = [
     "id": 66,
     "name": "Палитра пудровых румян 3 в 1",
     "cat": "MUST HAVE EDITION",
-    "price": 1905,
+    "price": 2130,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/03_02.jpg",
     "reviews": 41,
     "url": "https://www.essens.kg/palitra-pudrovih-rumyan-3-v-1-d201940/"
@@ -635,7 +635,7 @@ const PRODUCTS = [
     "id": 67,
     "name": "ПРОЗРАЧНАЯ ПУДРА \"Сэконд скин\"",
     "cat": "MUST HAVE EDITION",
-    "price": 1635,
+    "price": 1845,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/sspow02_Transparent_Powder.jpg",
     "reviews": 56,
     "url": "https://www.essens.kg/prozrachnaya-pudra-sekond-skin-d201915/"
@@ -644,7 +644,7 @@ const PRODUCTS = [
     "id": 68,
     "name": "Максимальное восстановление с маской",
     "cat": "MUST HAVE EDITION",
-    "price": 2550,
+    "price": 2820,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/setch80-Ultimate-Mask-Retreat_gif_RGB.jpg",
     "reviews": 2,
     "url": "https://www.essens.kg/maksimalynoe-vosstanovlenie-s-maskoy-d498364/"
@@ -653,7 +653,7 @@ const PRODUCTS = [
     "id": 69,
     "name": "Контурный карандаш для лица 03 Deep",
     "cat": "MUST HAVE EDITION",
-    "price": 1200,
+    "price": 1320,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/cons03_01.jpg",
     "reviews": 5,
     "url": "https://www.essens.kg/konturniy-karandash-dlya-litsa-03-deep-d363850/"
@@ -662,7 +662,7 @@ const PRODUCTS = [
     "id": 70,
     "name": "Хайлайтер 3в1",
     "cat": "MUST HAVE EDITION",
-    "price": 1600,
+    "price": 2130,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/blush03_01.jpg",
     "reviews": 38,
     "url": "https://www.essens.kg/haylayter-3v1-d363358/"
@@ -671,7 +671,7 @@ const PRODUCTS = [
     "id": 71,
     "name": "Жидкая помада нюд 01",
     "cat": "MUST HAVE EDITION",
-    "price": 1560,
+    "price": 1725,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/nll01_01.jpg",
     "reviews": 5,
     "url": "https://www.essens.kg/zhidkaya-pomada-nyud-01-d363817/"
@@ -680,7 +680,7 @@ const PRODUCTS = [
     "id": 72,
     "name": "Жидкая помада нюд 02",
     "cat": "MUST HAVE EDITION",
-    "price": 1560,
+    "price": 1725,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/nll02_01.jpg",
     "reviews": 12,
     "url": "https://www.essens.kg/zhidkaya-pomada-nyud-02-d363818/"
@@ -689,7 +689,7 @@ const PRODUCTS = [
     "id": 73,
     "name": "Жидкая помада нюд 04",
     "cat": "MUST HAVE EDITION",
-    "price": 1560,
+    "price": 1725,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/nll04_01.jpg",
     "reviews": 5,
     "url": "https://www.essens.kg/zhidkaya-pomada-nyud-04-d363820/"
@@ -698,7 +698,7 @@ const PRODUCTS = [
     "id": 74,
     "name": "Жидкая помада нюд 05",
     "cat": "MUST HAVE EDITION",
-    "price": 1560,
+    "price": 1725,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/nll05_01.jpg",
     "reviews": 5,
     "url": "https://www.essens.kg/zhidkaya-pomada-nyud-05-d363821/"
@@ -707,7 +707,7 @@ const PRODUCTS = [
     "id": 75,
     "name": "Жидкая помада нюд 07",
     "cat": "MUST HAVE EDITION",
-    "price": 1560,
+    "price": 1725,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/nll07_01.jpg",
     "reviews": 8,
     "url": "https://www.essens.kg/zhidkaya-pomada-nyud-07-d363823/"
@@ -818,7 +818,7 @@ const PRODUCTS = [
     "id": 86,
     "name": "Питательный крем Colostrum",
     "cat": "Colostrum",
-    "price": 1120,
+    "price": 1245,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/col16n_01.jpg",
     "reviews": 284,
     "url": "https://www.essens.kg/pitatelyniy-krem-colostrum-d172538/"
@@ -837,7 +837,7 @@ const PRODUCTS = [
     "id": 88,
     "name": "Гель для умывания с силиконовой щеточкой",
     "cat": "MUST HAVE EDITION",
-    "price": 1320,
+    "price": 1485,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/mhe02---facial-cleanser_01.jpg",
     "reviews": 315,
     "url": "https://www.essens.kg/gely-dlya-umivaniya-s-silikonovoy-shtetochkoy-d297259/"
@@ -866,7 +866,7 @@ const PRODUCTS = [
     "id": 91,
     "name": "Твердый дезодорант Део Стик с Алоэ Верa",
     "cat": "Aloe vera",
-    "price": 1030,
+    "price": 1170,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/ave83n_01.jpg",
     "reviews": 459,
     "url": "https://www.essens.kg/tverdiy-dezodorant-deo-stik-s-aloe-vera-d373820/"
@@ -875,7 +875,7 @@ const PRODUCTS = [
     "id": 92,
     "name": "Увлажняющий крем для лица",
     "cat": "Aloe vera",
-    "price": 1650,
+    "price": 1830,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/ave104_AVE_hydrating_face_cream_01.jpg",
     "reviews": 573,
     "url": "https://www.essens.kg/uvlazhnyayushtiy-krem-dlya-litsa-d299073/"
@@ -884,7 +884,7 @@ const PRODUCTS = [
     "id": 93,
     "name": "Сыворотка для лица с бакучиолом",
     "cat": "MUST HAVE EDITION",
-    "price": 1850,
+    "price": 2040,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/mhe09_MHE_Bakuchiol-Oil-Serum_2022_01.jpg",
     "reviews": 337,
     "url": "https://www.essens.kg/sivorotka-dlya-litsa-s-bakuchiolom-d300932/"
@@ -932,7 +932,7 @@ const PRODUCTS = [
     "id": 98,
     "name": "Рождественский гель для душа m024",
     "cat": "Для мужчин",
-    "price": 775,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Xmas2026_KAZ_Shower_Gel_e-shop.jpg",
     "reviews": 0,
     "url": "https://www.essens.kg/rozhdestvenskiy-gely-dlya-dusha-m024-d533152/"
@@ -950,7 +950,7 @@ const PRODUCTS = [
     "id": 100,
     "name": "Рождественский гель для душа w111",
     "cat": "Для женщин",
-    "price": 775,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Xmas2026_KAZ_Shower_Gel_e-shop.jpg",
     "reviews": 0,
     "url": "https://www.essens.kg/rozhdestvenskiy-gely-dlya-dusha-w111-d533148/"
@@ -959,7 +959,7 @@ const PRODUCTS = [
     "id": 101,
     "name": "Рождественский гель для душа w117",
     "cat": "Для женщин",
-    "price": 775,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Xmas2026_KAZ_Shower_Gel_e-shop.jpg",
     "reviews": 0,
     "url": "https://www.essens.kg/rozhdestvenskiy-gely-dlya-dusha-w117-d533150/"
@@ -968,7 +968,7 @@ const PRODUCTS = [
     "id": 102,
     "name": "Рождественский гель для душа w171",
     "cat": "Для женщин",
-    "price": 775,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Xmas2026_KAZ_Shower_Gel_e-shop.jpg",
     "reviews": 0,
     "url": "https://www.essens.kg/rozhdestvenskiy-gely-dlya-dusha-w171-d533151/"
@@ -977,7 +977,7 @@ const PRODUCTS = [
     "id": 103,
     "name": "Рождественский гель для душа w182",
     "cat": "Для женщин",
-    "price": 775,
+    "price": 855,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/Xmas2026_KAZ_Shower_Gel_e-shop.jpg",
     "reviews": 1,
     "url": "https://www.essens.kg/rozhdestvenskiy-gely-dlya-dusha-w182-d533149/"
@@ -1034,7 +1034,7 @@ const PRODUCTS = [
     "id": 109,
     "name": "Aloe vera Мягкий спрей плюс",
     "cat": "Aloe vera",
-    "price": 1715,
+    "price": 1950,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/AVE65_soft_spray_plus_2022_ave65_02.jpg",
     "reviews": 119,
     "url": "https://www.essens.kg/aloe-vera-myagkiy-sprey-plyus-d316367/"
@@ -1064,7 +1064,7 @@ const PRODUCTS = [
     "id": 112,
     "name": "Бальзам после бритья с Алоэ вера",
     "cat": "Aloe vera",
-    "price": 660,
+    "price": 720,
     "img": "https://static.essensworld.com/images/f/webp/goods/thumb/ave42n_01.jpg",
     "reviews": 254,
     "url": "https://www.essens.kg/balyzam-posle-brityya-s-aloe-vera-d396307/"
